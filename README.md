@@ -237,4 +237,4 @@ Prices are simulated for learning and are not real market data.
 
 ---
 
-Repo maintained by [G Nandakishore Reddy](https://www.nandakishore.dev) · more projects at [nandakishore.dev](https://www.nandakishore.dev)
+Built by [G Nandakishore Reddy](https://www.nandakishore.dev) · more projects at [nandakishore.dev](https://www.nandakishore.dev)

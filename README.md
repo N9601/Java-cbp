@@ -234,3 +234,7 @@ All routes are under `/api`. Errors return `{status, code, message}`.
   browser never sees the user id or role directly.
 
 Prices are simulated for learning and are not real market data.
+
+---
+
+Repo maintained by [G Nandakishore Reddy](https://www.nandakishore.dev) · more projects at [nandakishore.dev](https://www.nandakishore.dev)
